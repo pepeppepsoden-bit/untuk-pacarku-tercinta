@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Galeri Kita 💞</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav>
+    <a href="index.html">Beranda</a>
+    <a href="gallery.html">Galeri</a>
+    <a href="words.html">Kata-Kata</a>
+  </nav>
+  <div class="container">
+    <h2>Masih ingat ga foto ini? 📸</h2>
+    <div class="gallery">
+      <img src="gambar/anjay.jpg" alt="Foto 1" onclick="openLightbox(this.src)" />
+      <img src="gambar/slap.jpg" alt="Foto 2" onclick="openLightbox(this.src)" />
+      <img src="gambar/aniv.jpg" alt="Foto 3" onclick="openLightbox(this.src)" />
+      <img src="gambar/bajuolahraga.jpg" alt="Foto 4" onclick="openLightbox(this.src)" />
+      <img src="gambar/disnatalis.jpg" alt="Foto 5" onclick="openLightbox(this.src)" />
+      <img src="gambar/kebaya.jpg" alt="Foto 6" onclick="openLightbox(this.src)" />
+      <img src="gambar/cincin.jpg" alt="Foto 7" onclick="openLightbox(this.src)" />
+      <img src="gambar/moto.jpg" alt="Foto 8" onclick="openLightbox(this.src)" />
+    </div>
+  </div>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox hidden" onclick="closeLightbox()">
+    <img id="lightbox-img" src="" alt="Foto besar" />
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
